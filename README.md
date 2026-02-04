@@ -37,10 +37,6 @@ To use the Leap day theme:
 - [Пример блога](https://username.github.io) (добавьте реальные примеры)
 - [Пример документации](https://username.github.io)
 
-### Скриншоты:
-| Главная страница | Страница статьи | Мобильная версия |
-|------------------|-----------------|------------------|
-| ![Desktop](screenshots/desktop.png) | ![Article](screenshots/article.png) | ![Mobile](screenshots/mobile.png) |
 
 
 
