@@ -1,3 +1,9 @@
+![GitHub release](https://img.shields.io/github/v/release/pages-themes/leap-day)
+![Jekyll version](https://img.shields.io/badge/jekyll-%3E%3D%203.7-blue)
+![License](https://img.shields.io/github/license/pages-themes/leap-day)
+![GitHub last commit](https://img.shields.io/github/last-commit/pages-themes/leap-day)
+
+
 # The Leap day theme
 
 [![.github/workflows/ci.yaml](https://github.com/pages-themes/leap-day/actions/workflows/ci.yaml/badge.svg)](https://github.com/pages-themes/leap-day/actions/workflows/ci.yaml) [![Gem Version](https://badge.fury.io/rb/jekyll-theme-leap-day.svg)](https://badge.fury.io/rb/jekyll-theme-leap-day)
@@ -24,7 +30,34 @@ To use the Leap day theme:
     gem "github-pages", group: :jekyll_plugins
     ```
 
+##  Примеры
+
+### Сайты, использующие Leap Day:
+- [Демо-сайт темы](http://pages-themes.github.io/leap-day)
+- [Пример блога](https://username.github.io) (добавьте реальные примеры)
+- [Пример документации](https://username.github.io)
+
+
+
+
 ## Customizing
+
+
+### Цветовая схема
+
+Вы можете легко изменить цветовую схему, добавив в ваш `style.scss`:
+
+```scss
+---
+---
+
+// Переопределение переменных
+$body-bg: #f8f9fa;
+$text-color: #333;
+$link-color: #2a7ae2;
+
+@import "{{ site.theme }}";
+
 
 ### Configuration variables
 
@@ -97,6 +130,20 @@ See the [open issues](https://github.com/pages-themes/leap-day/issues) for a lis
 
 The Leap day theme is intended to make it quick and easy for GitHub Pages users to create their first (or 100th) website. The theme should meet the vast majority of users' needs out of the box, erring on the side of simplicity rather than flexibility, and provide users the opportunity to opt-in to additional complexity if they have specific needs or wish to further customize their experience (such as adding custom CSS or modifying the default layout). It should also look great, but that goes without saying.
 
+##  Сообщество
+
+### Нужна помощь?
+- [Создайте Issue](https://github.com/pages-themes/leap-day/issues/new) для багов и вопросов
+- Обсудите на [GitHub Discussions](https://github.com/pages-themes/leap-day/discussions)
+- Прочитайте [официальную документацию Jekyll](https://jekyllrb.com/docs/)
+
+### Понравилась тема?
+-  Поставьте звезду репозиторию
+-  Сделайте fork для своих экспериментов
+-  Watch, чтобы следить за обновлениями
+
+
+
 ## Contributing
 
 Interested in contributing to Leap day? We'd love your help. Leap day is an open source project, built one contribution at a time by users like you. See [the CONTRIBUTING file](docs/CONTRIBUTING.md) for instructions on how to contribute.
@@ -114,3 +161,12 @@ If you'd like to preview the theme locally (for example, in the process of propo
 ### Running tests
 
 The theme contains a minimal test suite, to ensure a site with the theme would build successfully. To run the tests, simply run `script/cibuild`. You'll need to run `script/bootstrap` once before the test script will work.
+
+
+ **Чистый минималистичный дизайн**  
+ **Полная поддержка GitHub Pages**  
+ **Адаптивный дизайн** (mobile-first)  
+ **Легкая кастомизация** через CSS/Sass  
+ **Встроенная поддержка Google Analytics**  
+ **SEO-friendly** структура  
+ **Быстрая загрузка** (~10KB стилей)  
